@@ -20,3 +20,5 @@ ctr pull image docker.io/library/redis:latest
 Alternative to CLI-ctr is **nerdctl CLI**
 
 <img width="591" alt="image" src="https://github.com/user-attachments/assets/f3af034a-aaa8-4ba7-8453-040c7fc9e158">
+
+cri ctl is cmd utility to interract with CRI compatible CRI.
